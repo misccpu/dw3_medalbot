@@ -1,6 +1,7 @@
 *Thumbs.db*
 __pycache__
 .venv
+.venv315
 .idea
 .vs
 .vscode
