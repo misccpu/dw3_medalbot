@@ -231,7 +231,7 @@ class LibmgbaEmulator:
 
     def shutdown(self) -> None:
         """
-        This method is called whenever the bot shuts down, either because and error occurred or because
+        This method is called whenever the bot shuts down, either because an error occurred or because
         the user initiated the exit (by pressing Escape or closing the window.)
 
         It's saving the current emulator state into a save state file so that the next time the bot starts,

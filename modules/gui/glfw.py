@@ -10,7 +10,7 @@ from modules.game import set_rom
 from modules.libmgba import LibmgbaEmulator
 
 if TYPE_CHECKING:
-    from pokebot import StartupSettings
+    from medalbot import StartupSettings
 
 
 WIDTH = 240

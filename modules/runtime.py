@@ -11,7 +11,7 @@ def is_virtualenv() -> bool:
 
 def get_base_path() -> Path:
     """
-    :return: A `Path` object to the base directory of the bot (where `pokebot.py` is located.)
+    :return: A `Path` object to the base directory of the bot (where `medalbot.py` is located.)
     """
     return Path(__file__).parent.parent
 
